@@ -8,3 +8,13 @@
 Copyright (C) 2026 yonah_ag
 
 This program is free software; you can redistribute it or modify it under the terms of the GNU General Public License version 3 as published by the Free Software Foundation and appearing in the LICENSE file.  
+
+### Installation
+
+Close MuseScore.<br>
+<br>
+Create a sub-folder in your MuseScore 4 plugins folder. (Suggested name TAB Ring).<br>
+Download TABRing4.qml and TABRing4.png to this new sub-folder.<br>
+<br>
+Open MuseScore and go to Plugins > Manage plugins.<br>
+Select TAB Ring and choose Enable.
