@@ -60,4 +60,4 @@ The plugin works with a selection of measures on the TAB Ring stave or all measu
 <li>Example (below) <b>$23</b> stops sustain on strings 2 and 3.
 </ul>
 
-![02](https://github.com/yonah-ag/MuseScore4-TAB-Ring/blob/main/Pics/TABRingX01.png)
+![02](https://github.com/yonah-ag/MuseScore4-TAB-Ring/blob/main/Pics/TabRingX01.png)
