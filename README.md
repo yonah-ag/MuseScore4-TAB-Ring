@@ -24,8 +24,7 @@ This program is free software; you can redistribute it or modify it under the te
 
 ### What TAB Ring does
 
-TAB Ring extends note playback (sustain) until there is another note on the same string - just like playback on a physical guitar.<br>
-It accomplishes this by adding tied notes to chords in a dedicated tablature stave: the TAB Ring stave.
+TAB Ring extends note playback (sustain) until there is another note on the same string - just like playback on a physical guitar. It accomplishes this by adding tied notes to chords in a dedicated tablature stave: the TAB Ring stave.
 <ul>
 <li>The main stave provides the viewable score but is muted to avoid playback.
 <li>The hidden TAB Ring stave provides all playback.
@@ -52,7 +51,7 @@ The plugin works with a selection of measures on the TAB Ring stave or all measu
 <li>Press the <b>Process</b> button.
 </ul>
 
-### Reducing length of sustain
+### Reducing sustain duration
 
 <ul>
 <li>Use stave text starting with <b>$</b> to list strings where the sustain should be stopped.
