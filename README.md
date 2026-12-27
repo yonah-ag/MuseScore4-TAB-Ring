@@ -55,6 +55,7 @@ The plugin works with a selection of measures on the TAB Ring stave or all measu
 ### Reducing length of sustain
 
 <ul>
-<li>Use stave text starting with <b>$</b> to list strings to stop.
-<li>Example (below) <b>$23</b> stops sustain on strings 2 and 3
+<li>Use stave text starting with <b>$</b> to list strings where the sustain should be stopped.
+<li>This can be useful when there is a change of chord and some strings cannot be held down whilst open strings can continue to ring.
+<li>Example (below) <b>$23</b> stops sustain on strings 2 and 3.
 </ul>
