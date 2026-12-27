@@ -14,17 +14,28 @@ This program is free software; you can redistribute it or modify it under the te
 Close MuseScore.<br>
 <br>
 Create a sub-folder in your MuseScore 4 plugins folder. (Suggested name TAB Ring).<br>
-Download TABRing4.qml and TABRing4.png to this new sub-folder.<br>
+Download <b>TABRing4.qml</b> and <b>TABRing4.png</b> to this new sub-folder.<br>
 <br>
 Open MuseScore and go to Plugins > Manage plugins.<br>
 Select TAB Ring and choose Enable.
 
-### Using TAB Ring
+### What TAB Ring does
 
 TAB Ring extends note playback (sustain) until there is another note on the same string - just like playback on a physical guitar.<br>
 It accomplishes this by adding tied notes to chords in a dedicated tablature stave: the TAB Ring stave.
 <ul>
-<li>The main stave provides the viewable TAB score but is muted to avoid playback
-<li>The hidden TAB Ring stave provides all playback
-<li>Sustain of any note can be stopped by using <b>$</b> stave texts in the TAB Ring stave
+<li>The main stave provides the viewable score but is muted to avoid playback.
+<li>The hidden TAB Ring stave provides all playback.
+<li>Sustain of any note can be stopped by using <b>$</b> stave texts in the TAB Ring stave.
+</ul>
+
+### Stave Setup
+
+<ul>
+<li>The first stave is assumed to be the main score stave and is left untouched by the plugin.
+<li>A tablature stave is required to show which notes are played on which strings.<br>
+This would typically be the first stave but this is not strictly necessary.
+<li>A second tablature stave is required for TAB Ring processing.<br>
+This must be the 2nd, 3rd or 4th stave in the score and <b>must not</b> be a linked stave.
+<li>Any other staves can be included.
 </ul>
