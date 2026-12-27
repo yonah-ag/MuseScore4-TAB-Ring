@@ -18,3 +18,13 @@ Download TABRing4.qml and TABRing4.png to this new sub-folder.<br>
 <br>
 Open MuseScore and go to Plugins > Manage plugins.<br>
 Select TAB Ring and choose Enable.
+
+### Using TAB Ring
+
+TAB Ring extends note playback (sustain) until there is another note on the same string - just like playback on a physical guitar.<br>
+It accomplishes this by adding tied notes to chords in a dedicated tablature stave: the TAB Ring stave.
+<ul>
+<li>The main stave provides the viewable TAB score but is muted to avoid playback
+<li>The hidden TAB Ring stave provides all playback
+<li>Sustain of any note can be stopped by using <b>$</b> stave texts in the TAB Ring stave
+</ul>
