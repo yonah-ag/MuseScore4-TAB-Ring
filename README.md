@@ -1,7 +1,7 @@
 # MuseScore4-TAB-Ring
 "Let Ring" plugin for fretted instruments in MuseScore 4
 
-![01](https://github.com/yonah-ag/musescore-tab-ring/blob/main/pics/TABRing1.png)
+![01](https://github.com/yonah-ag/MuseScore4-TAB-Ring/blob/main/Pics/TABRingUI.png)
 
 ### License
 
