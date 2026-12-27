@@ -59,3 +59,5 @@ The plugin works with a selection of measures on the TAB Ring stave or all measu
 <li>This can be useful when there is a change of chord and some strings cannot be held down whilst open strings can continue to ring.
 <li>Example (below) <b>$23</b> stops sustain on strings 2 and 3.
 </ul>
+
+![02](https://github.com/yonah-ag/MuseScore4-TAB-Ring/blob/main/Pics/TABRingX01.png)
