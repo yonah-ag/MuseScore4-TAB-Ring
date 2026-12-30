@@ -36,8 +36,8 @@ TAB Ring extends note playback (sustain) until there is another note on the same
 <ul>
 <li>The first stave is assumed to be the main score stave and is left untouched by the plugin.
 <li>A tablature stave is required to show which notes are played on which strings.<br>
-This would typically be the first stave but this is not strictly necessary.
-<li>A second tablature stave is required for TAB Ring processing.<br>
+This can be the first stave if it is already a tablature stave.
+<li>A tablature stave is required for TAB Ring processing.<br>
 This must be the 2nd, 3rd or 4th stave in the score and <b>must not</b> be a linked stave.
 <li>Any other staves can be included.
 </ul>
