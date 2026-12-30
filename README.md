@@ -64,6 +64,6 @@ The plugin works with a selection of measures on the TAB Ring stave or all measu
 ### Version History
 
 <table>
-<tr><td>1.0.0<td>27 Dec 2026</td><td>Initial Release</tr>
 <tr><td>1.0.1<td>30 Dec 2026</td><td>Create ring notes as hidden</tr>
+<tr><td>1.0.0<td>27 Dec 2026</td><td>Initial Release</tr>
 </table>
